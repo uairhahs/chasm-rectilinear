@@ -89,6 +89,7 @@ logo() { # SVG OUTFILE
 
 logo "$HERE/logos/cachyos.svg" os_cachy_default
 logo "$HERE/logos/steamos.svg" os_steam
+logo "$HERE/logos/nixos.svg" os_nixos
 
 # mouse cursor: sharp tilted pointer, straight edge to the right-hand point and a
 # long concave sweep back, rounded corners and a soft shadow. rEFInd uses the
