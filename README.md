@@ -1,6 +1,6 @@
 # Rectilinear
 
-## A minimal rEFInd theme: Material 3 Expressive colours derived from the wallpaper, glass highlights, Space Mono
+## A minimal rEFInd and Chasm theme: fine outline icons on light through glass, Space Mono
 
 ![Rectilinear](preview.png)
 
@@ -16,8 +16,8 @@
 
 4.  The `utils` folder regenerates every generated asset, including `preview.png`:
     run `utils/build.sh` after editing `utils/tokens.sh` (colours, shapes, sizes), the glyphs in
-    `utils/glyphs`, or the font. Stock OS icons live untouched in `utils/os-src` and are
-    refitted so every big icon has the same padding. Colours come from `rectilinear/background.png` via `matugen` (Material 3 dynamic colour), so a new wallpaper re-themes everything. Needs ImageMagick, `rsvg-convert`, `matugen` and `jq`. The preview is a mock-up
+    `utils/glyphs`, or the font. OS logos are drawn as outlines of one size and line width: from the vectors in
+    `utils/os-logos`, or traced from the pictures in `utils/os-src` where there is none. Colours come from one seed colour via `matugen` (`M3_PRIMARY_SEED` in `tokens.sh`). Needs ImageMagick, `rsvg-convert`, `matugen` and `jq`. The preview is a mock-up
     composited from the real assets, not a screenshot of rEFInd.
 
 5.  To enable the theme add `include themes/rectilinear/theme.conf` at the end of
@@ -28,8 +28,9 @@
 7.  HiDPI screens: fonts are drawn at their native pixel size, so on a large panel
     (for example RefindPlus at native resolution, which scales icons but not text)
     add `font themes/rectilinear/fonts/space-mono-56.png` after the `include` line.
-8.  The background can be replaced by any PNG; run `utils/build.sh` afterwards so the
-    colours follow it.
+8.  The background can be replaced by any PNG. To match the icons to it, change
+    `M3_PRIMARY_SEED` and run `utils/build.sh`.
+9.  The earlier look (filled icons in coloured containers) is tagged `v1.0.0`.
 
 Entries should be autodetected and shown with the proper icons.
 
@@ -50,5 +51,10 @@ utils/make_badged.sh os_arch tool_windows_rescue os_arch_previous
 
 > Inherits some OS Icons from [munlik's](https://github.com/munlik/refind-theme-regular) repository.
 
-> Function icon glyphs are [Material Symbols](https://github.com/marella/material-symbols) (Rounded, filled, Apache-2.0), set in Material 3 Expressive containers.
+> Function icon glyphs are [Lucide](https://lucide.dev) (ISC).
+
+> Most OS logos are drawn from [Simple Icons](https://simpleicons.org) (CC0-1.0). The logos belong to their projects and are not part of this theme's licence.
+
+> Background photo by [Veli Batuhan Aytac](https://unsplash.com/photos/Td7YwlcfStI) on Unsplash (Unsplash License).
+
 > Font is [Space Mono](https://fonts.google.com/specimen/Space+Mono) by Colophon Foundry (SIL OFL 1.1).

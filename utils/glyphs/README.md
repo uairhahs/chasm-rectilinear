@@ -1,2 +1,1 @@
-Glyphs are from [Material Symbols](https://github.com/marella/material-symbols)
-(Rounded, filled, weight 500), licensed Apache-2.0.
+Glyphs are from [Lucide](https://lucide.dev) 1.96.0 (`lucide-static`), licensed ISC.
